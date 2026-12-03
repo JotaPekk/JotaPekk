@@ -60,6 +60,6 @@ status:          aprendendo todo dia
 
 <div align="center">
 
-Feito com ☕ e muito estudo · @JotaPekk
+· @JotaPekk ·
 
 </div>
