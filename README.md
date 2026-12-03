@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=900&lines=Jo%C3%A3o+Pedro+Costa;Estudante+de+Gest%C3%A3o+da+TI;Python+%7C+FastAPI+%7C+Infraestrutura;Em+busca+da+primeira+oportunidade+em+TI)](https://github.com/JotaPekk)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=900&lines=Jo%C3%A3o+Pedro+Picolo;Estudante+de+Gest%C3%A3o+da+TI;Python+%7C+FastAPI+%7C+Infraestrutura;Em+busca+da+primeira+oportunidade+em+TI)](https://github.com/JotaPekk)
 
 ![visualizações do perfil](https://komarev.com/ghpvc/?username=JotaPekk&style=flat&color=3fb950&label=visualiza%C3%A7%C3%B5es)
 
@@ -46,7 +46,6 @@ status:          aprendendo todo dia
 
 - Conseguir a primeira oportunidade na área de TI
 - Aprofundar Python e desenvolvimento de APIs
-- Aprender infraestrutura de TI do zero ao prático
 
 ---
 
